@@ -7,7 +7,7 @@ CV
 
 ## Professional Summary
 
-Computer Science undergraduate, IT operations specialist, and certified technical tradesperson with experience across systems and network administration, cybersecurity analysis, data analysis, simulation operations, and electrical/computer engineering installation. Steady progression from entry-level operations to senior technical and analytical roles in high-accountability environments, focused on reliability, operational continuity, and practical problem-solving.
+Computer Science graduate, IT operations specialist, and certified technical tradesperson with experience across systems and network administration, cybersecurity analysis, data analysis, simulation operations, and electrical/computer engineering installation. Steady progression from entry-level operations to senior technical and analytical roles in high-accountability environments, focused on reliability, operational continuity, and practical problem-solving.
 
 ---
 
